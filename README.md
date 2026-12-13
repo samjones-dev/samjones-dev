@@ -12,6 +12,10 @@ Multi-agent systems and models that run where your data lives.
 - **[espigue](https://github.com/samjones-dev/espigue)** -> topic in, cited literature review out. Drives the search from the disagreements and gaps it finds; every citation and quote is mechanically verified. pip-installable, OpenRouter-backed.
 - **[traitseed](https://github.com/samjones-dev/traitseed)** -> reproducible diversity for LLM data generation, seeded from curated trait lattices.
 
+### Models
+
+- **[TinyEM-preview](https://huggingface.co/Releneo/TinyEM-preview)** -> a small English embedding model for search and RAG: 8.9 million parameters in a 35 MB file, reading up to 1,024 tokens. Experimental pre-release on Hugging Face, free for non-commercial use (CC BY-NC 4.0).
+
 ### Elsewhere
 
 [coprime](https://coprimelabs.com/) · [LinkedIn](https://www.linkedin.com/in/samuel-jonathan-jones) 
