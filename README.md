@@ -14,7 +14,9 @@ Multi-agent systems and models that run where your data lives.
 
 ### Models
 
-- **[TinyEM-preview](https://huggingface.co/Releneo/TinyEM-preview)** -> a small English embedding model: 8.9 million parameters in a 35 MB file, with a context length of 1,024 tokens. Best embedding model under 35m parameters on MTEB. Experimental pre-release on Hugging Face, free for non-commercial use (CC BY-NC 4.0).
+- **[TinyEM-preview](https://huggingface.co/Releneo/TinyEM-preview)** -> a small English embedding model: 8.9 million parameters in a 35 MB file, with a context length of 1,024 tokens. Best zero-shot embedding model under 35m parameters on MTEB. Experimental pre-release on Hugging Face, free for non-commercial use (CC BY-NC 4.0).
+
+- **[TinyEM-text](https://huggingface.co/Releneo/TinyEM-text)** -> a small English embedding model: 9.8 million parameters in a 40 MB file, with a context length of 1,024 tokens. Best zero-shot embedding model under 50m parameters. MIT license. Higly optimized varients avialable including point and shot zero dependency hard coded rust libs with close to instant cold start. 
 
 ### Elsewhere
 
